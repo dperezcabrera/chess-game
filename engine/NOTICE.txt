@@ -1,0 +1,5 @@
+Stockfish.js 18 (lite, single thread) — (c) Chess.com, LLC; based on Stockfish by T. Romstad, M. Costalba,
+J. Kiiski, G. Linscott and contributors. Licensed under the GNU GPL v3.
+Source code: https://github.com/nmrugg/stockfish.js and https://github.com/official-stockfish/Stockfish
+License text: https://www.gnu.org/licenses/gpl-3.0.html
+This game runs the engine unmodified, in a Web Worker, and talks to it through the UCI protocol.

@@ -1,0 +1,8 @@
+{
+  "title": "Ajedrez",
+  "author": "dperezcabrera",
+  "category": "Estrategia",
+  "description": "Juega al ajedrez en solitario contra bots, con el motor Stockfish en tu navegador.",
+  "tags": ["Ajedrez", "Un jugador", "Bots"],
+  "cover": "./portada.svg"
+}
